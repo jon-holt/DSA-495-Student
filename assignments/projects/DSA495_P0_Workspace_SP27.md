@@ -8,7 +8,6 @@
 | **Due** | **Thursday, Jan 21, 11:59 PM** |
 | **Weight** | Completion-graded, no rubric. P0 counts as part of your in-class credit |
 | **Submit** | One notebook to the **P0** dropbox on Moodle. Filename `DSA495_002_SP27_P0_[yourUnityID].ipynb` |
-| **Time** | About 45–60 minutes: Colab and the smoke test ~10, GitHub ~15, the two data accounts ~20–30 |
 
 ---
 
