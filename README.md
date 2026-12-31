@@ -3,7 +3,7 @@
 **Linking Satellite Data to People & Places** · NC State Data Science and AI Academy · Spring 2027
 
 This repository has the course materials for DSA 495-002. New files are added each week.
-The syllabus, due dates, and submission dropboxes are on Moodle.
+The syllabus is in [`course/DSA495_Syllabus_SP27.md`](course/DSA495_Syllabus_SP27.md). Due dates and submission dropboxes are on Moodle.
 
 ## How to open a lab
 
@@ -16,6 +16,7 @@ The syllabus, due dates, and submission dropboxes are on Moodle.
 
 | Folder | Contents |
 |---|---|
+| `course/` | The syllabus and other course documents |
 | `assignments/labs/` | One notebook for each weekly lab |
 | `datasets/` | The course data pack: the North Carolina data files the labs read. `datasets/README.md` lists the source, version, and license of each file |
 | `requirements.txt` | The Python packages the labs install |

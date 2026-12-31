@@ -5,6 +5,3 @@ __pycache__/
 *.pyc
 ~$*
 data_pack/
-# the syllabus is posted on Moodle only
-*Syllabus*
-*syllabus*
