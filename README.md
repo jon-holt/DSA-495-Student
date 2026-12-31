@@ -18,5 +18,6 @@ The syllabus is in [`course/DSA495_Syllabus_SP27.md`](course/DSA495_Syllabus_SP2
 |---|---|
 | `course/` | The syllabus and other course documents |
 | `assignments/labs/` | One notebook for each weekly lab |
+| `assignments/projects/` | The handout for each project milestone (P0–P4) |
 | `datasets/` | The course data pack: the North Carolina data files the labs read. `datasets/README.md` lists the source, version, and license of each file |
 | `requirements.txt` | The Python packages the labs install |
