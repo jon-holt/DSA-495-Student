@@ -138,7 +138,7 @@ The project row changes from week to week. The milestone handouts estimate 2–3
 - a **NASA Earthdata Login**, which gives access to NASA satellite data, and
 - a **Google Earth Engine** project for noncommercial use, which lets you run calculations on Google's copy of many satellite products.
 
-Approval for both can take a few days, so please request them in Week 1. If an account is not approved in time, you can still finish every Lab, because each Lab also loads its data from the course data pack.
+Both accounts work as soon as you finish signing up. The P0 handout lists the steps for each one and gives you a short code cell that checks the account works. If an account does not work, you can still finish every Lab, because each Lab also loads its data from the course data pack.
 
 **The course data pack.** Some public datasets were moved or removed from government websites in 2025. To make sure every Lab works on the day we use it, I have saved a copy of each file the Labs need, clipped to North Carolina, in the course GitHub repository. Each file is listed in the data pack's README with its source, version, the date it was downloaded, and its license. Labs teach you to get the data from the original source and also load the same data from the pack.
 
@@ -254,7 +254,7 @@ A strong question names a place, a satellite measurement, and a group of people.
 
 | Milestone | Due | What you turn in |
 |---|---|---|
-| **P0** · Workspace | Thu Jan 21 | Colab working, a GitHub repository for the project, the Week 1 setup check output, and both data accounts requested |
+| **P0** · Workspace | Thu Jan 21 | Colab working, a GitHub repository for the project, the Week 1 setup check output, and both data accounts set up and tested |
 | **P1** · Your question and your data | **Thu Feb 4** | Your question; your places; one satellite product and one people dataset; the version, resolution, and license of each; evidence that you can load each one |
 | **P2** · Pixels to places | **Thu Feb 25** | Your satellite product summarized to your places, with a data record (product, version, resolution, dates, license) and the checks that show the summary is correct |
 | **P3** · Places to people | **Thu Apr 1** | The join to your people data, with row counts before and after; one map, one scatterplot, and one comparison between groups of places |
