@@ -198,5 +198,5 @@ does not appear anywhere in it. It will not appear if you used Colab Secrets as 
 | `ee.Initialize` error about a project that is not registered or not found | The project ID is misspelled, or registration did not finish | Copy the ID from the [Cloud Console](https://console.cloud.google.com) and finish the registration page |
 | The sign-in window uses the wrong Google account | You are signed in to more than one Google account | Sign in with one account only, or use a private (incognito) browser window |
 
-If none of these match, email me the error message with DSA495-002 in the subject line, or
+If none of these match, email me (jrholt2@ncsu.edu) the error message with DSA495-002 in the subject line, or
 bring it to office hours (Fridays, 2:00–3:00 PM, on Zoom).

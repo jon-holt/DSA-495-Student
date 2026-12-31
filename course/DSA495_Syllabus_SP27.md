@@ -5,12 +5,12 @@
 |---|---|
 | **Semester** | Spring 2027 |
 | **Instructor** | Jonathan Holt |
-| **Email** | Listed on the Moodle course page. Put DSA495-002 in the subject line |
+| **Email** | jrholt2@ncsu.edu. Put DSA495-002 in the subject line |
 | **Office Hours** | Fridays, 2:00–3:00 PM, on Zoom, plus by appointment (Zoom link on Moodle) |
 | **Preferred contact** | Email; expect a reply within one business day |
 | **Peer Support** | [DSA Course Collaboration Leaders Peer Support Hours](https://datascienceacademy.ncsu.edu/courses/course-collaboration-leaders/) |
 | **Section** | 002 |
-| **Class Meetings** | Fridays, 50 minutes; the time and room are listed in MyPack and on Moodle. Attendance required |
+| **Class Meetings** | Fridays, 10:40–11:30 AM, 209 Winston Hall. Attendance required |
 | **First / last meeting** | Friday, Jan 15 / Friday, Apr 23, 2027 (14 meetings) |
 | **Credit hours** | 1 |
 | **Last updated** | December 31, 2026 |
@@ -23,7 +23,7 @@ Students will learn to use existing satellite products as data for analysis. App
 
 **Skill-based prerequisite:** basic familiarity with a programming language (for example, Python or R).
 
-**The language of this course is Python.** Everything I teach, show, and grade is in Python, using Google Colab. If you know R better than Python, that is fine. Week 0 (below) includes a short guide for reading Python when you already know another language.
+**The language of this course is Python.** Everything I teach, show, and grade is in Python, using Google Colab. If you know R better than Python, that is fine. Every lab gives you Python code to start from, and each block of code has a comment above it that says what the code does.
 
 **What we do every week.** Satellites measure things about every place on Earth, many times a year: how much of the ground is covered by trees, how hot the ground surface is, how much pollution is in the air above it, how bright it is at night. Government agencies and universities turn those measurements into free data products. This course teaches you to use those products to answer questions about people and places, such as:
 
@@ -170,18 +170,6 @@ We work through the same questions in class so that we can help each other. You 
 | NASA Black Marble | Wk 10 | How bright each area is at night |
 | NASA OPERA surface water; Overture building footprints | Wk 11 | Where water covered the ground after a flood, and the outline of every building |
 | AlphaEarth satellite embeddings | Wk 12 | An AI-made summary of each 10 m square, as a list of 64 numbers |
-
----
-
-## Week 0: Getting Ready (optional, before Jan 15)
-
-Posted on Moodle before the term starts:
-
-- **Skills self-check notebook.** About twenty minutes, not graded. It tells you which parts of Python to review before Week 2. You report your result in A1.
-- **Python essentials notebook.** The Python this course uses and nothing else: lists and dictionaries, functions, f-strings, and reading an error message.
-- **Reading Python when you know R.** A one-page guide that shows the R version of each Python step we use.
-
-These are optional. If the self-check is difficult for you, please work through the Python essentials notebook before Week 2.
 
 ---
 
