@@ -1,0 +1,16 @@
+# DSA 495 course packages, installed by the setup cell of every lab:
+#   %pip install -q -r https://raw.githubusercontent.com/jon-holt/DSA-495-Student/main/requirements.txt
+# Google Colab already has some of these; pip skips the ones that are installed.
+# Versions are not pinned yet. Pin them after the first run in a fresh Colab runtime (January 2027).
+geopandas
+mapclassify
+rasterio
+xarray
+rioxarray
+netCDF4
+exactextract
+pystac-client
+planetary-computer
+earthaccess
+earthengine-api
+duckdb

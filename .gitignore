@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.env
+*.pyc
+~$*
+data_pack/
+# the syllabus is posted on Moodle only
+*Syllabus*
+*syllabus*
