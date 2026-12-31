@@ -75,11 +75,12 @@ you find missing parts before I grade the work.
 **P1, P2, and P3 may each be revised once**, within one week of getting feedback, with a
 short note saying what changed. The revised score replaces the original.
 
-- My feedback on each criterion names what to fix. **If you fix everything the feedback
-  names for a criterion, that criterion scores 4**, even if the feedback did not
-  describe a path to a 4.
-- If you fix the problem that caused a 2 but not the extra step the feedback suggested
-  for a 4, the criterion scores 3.
+- My feedback on each criterion names what to fix. **Fixing everything the feedback names
+  for a criterion raises that criterion to 3.** Fixing only some of it leaves the score
+  where it was.
+- **A 4 on a revision is scored the same way as a 4 on a first submission:** the revised
+  work must meet the Excellent description in the rubric. Doing what the feedback
+  suggested is not enough on its own.
 - A criterion that first scored 1 can rise to at most 3.
 - A revision never lowers a score. If a revision removes a required part, the original
   score stays, and my note names the part that was removed.

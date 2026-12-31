@@ -209,7 +209,7 @@ The score is the weighted average of the criteria, converted with one formula: *
 
 Submit a self-scored copy of the rubric with each milestone. It is not graded, takes about ten minutes, and helps you find missing parts before I grade the work.
 
-**P1, P2, and P3 may each be revised once**, within one week of getting feedback, with a note saying what changed. The revised score replaces the original. If you fix everything my feedback names for a criterion, that criterion scores 4, except that a criterion that first scored 1 can rise to at most 3. A revision never lowers a score. P4 and the lightning talk cannot be revised, because the term ends.
+**P1, P2, and P3 may each be revised once**, within one week of getting feedback, with a note saying what changed. The revised score replaces the original. If you fix everything my feedback names for a criterion, that criterion rises to 3. A 4 on a revision needs work that meets the Excellent description, the same as on a first submission. A criterion that first scored 1 can rise to at most 3. A revision never lowers a score. P4 and the lightning talk cannot be revised, because the term ends.
 
 ### Grading Scale
 
