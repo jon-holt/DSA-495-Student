@@ -201,15 +201,15 @@ Every rubric in this course is posted in **Week 1**, in two documents: *DSA 495 
 | Level | What it means |
 |---|---|
 | **4 · Excellent** | Correct, complete, and shows judgment about *why* this choice and not the alternatives |
-| **3 · Proficient** | Correct and complete |
-| **2 · Developing** | Attempted, but incomplete or partly wrong, or a required part is missing |
+| **3 · Proficient** | Every required part is there and is a real attempt. A wrong number gets a note from me, not a lower score |
+| **2 · Developing** | A required part is missing, or a value is made up (the data cannot produce it) |
 | **1 · Limited** | Missing, or present but unusable |
 
 The score is the weighted average of the criteria, converted with one formula: **percentage = 88 + (average − 3) × 12**. Proficient on every criterion is an 88, a B+. Correct and complete work earns that grade. The A range requires judgment: a check that could have failed, and a stated reason for your choice.
 
 Submit a self-scored copy of the rubric with each milestone. It is not graded, takes about ten minutes, and helps you find missing parts before I grade the work.
 
-**P1, P2, and P3 may each be revised once**, within one week of getting feedback, with a note saying what changed. The revised score replaces the original. A criterion that first scored 1 can rise to at most 3. P4 and the lightning talk cannot be revised, because the term ends.
+**P1, P2, and P3 may each be revised once**, within one week of getting feedback, with a note saying what changed. The revised score replaces the original. If you fix everything my feedback names for a criterion, that criterion scores 4, except that a criterion that first scored 1 can rise to at most 3. A revision never lowers a score. P4 and the lightning talk cannot be revised, because the term ends.
 
 ### Grading Scale
 
